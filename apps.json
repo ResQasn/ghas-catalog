@@ -1,5 +1,23 @@
 {
- "apps": [],
- "count": 0,
- "updated_at": "2027-01-01T00:00:00Z"
+ "apps": [
+  {
+   "full_name": "bailang1218/deepseek-harness-desktop",
+   "name": "DeepSeek Harness Desktop",
+   "description": "DeepSeek Harness 的 Windows 桌面端：自带 Node 运行时，装完不用开终端，内置 WebView2 界面。",
+   "stars": 0,
+   "forks": 0,
+   "language": "C#",
+   "topics": [
+    "ai-agents",
+    "desktop",
+    "windows"
+   ],
+   "avatar": "https://avatars.githubusercontent.com/u/0?v=4",
+   "added_by": "ResQasn",
+   "added_at": "2027-01-01",
+   "source": "manual"
+  }
+ ],
+ "count": 1,
+ "updated_at": "2027-01-01T19:54:58Z"
 }

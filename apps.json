@@ -1,5 +1,13 @@
 {
- "apps": [],
- "count": 0,
- "updated_at": "2027-01-01T00:00:00Z"
+ "apps": [
+  {
+   "full_name": "localsend/localsend",
+   "name": "localsend",
+   "description": "test entry",
+   "stars": 1,
+   "category": "dev"
+  }
+ ],
+ "count": 1,
+ "updated_at": "2027-01-01T18:33:20Z"
 }
